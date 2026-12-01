@@ -9,3 +9,11 @@ body {
 label, h2, h3, p {
   color: #faf6f6 !important;
 }
+:root { 
+ --color-primary: #f7f4f48a;
+ --color-secondary: #bb0a12; 
+ --color-bg: #199c08;
+ --color-text: #b90066; 
+ --radius: 8px; 
+ --space: 1rem; 
+} 
