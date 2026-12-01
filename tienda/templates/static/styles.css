@@ -17,3 +17,6 @@ label, h2, h3, p {
  --radius: 8px; 
  --space: 1rem; 
 } 
+@media (max-width: 768px) {
+/* menú colapsado, tablas en tarjetas, etc. */
+}
